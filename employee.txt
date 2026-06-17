@@ -1,0 +1,3 @@
+101,Kashish,Finance,70000
+102,Riyanshi,IT,78000
+103,Aditya,CS,80000
